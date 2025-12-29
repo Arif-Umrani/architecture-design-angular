@@ -1,0 +1,417 @@
+// Roboto Font Link Import
+$activeBorder: 1px solid gray;
+$titleFont: 64px;
+$smallFont: 12px;
+$titleColor: #BDBDBD;
+$textColor: #333333;
+
+@mixin nav-bar {
+  font-size: $smallFont;
+  padding: 0;
+  letter-spacing: 4px;
+
+}
+
+@mixin gray-title {
+  color: $titleColor;
+  font-weight: 300;
+}
+
+@mixin black-title {
+  font-weight: 700;
+  color: $textColor;
+  margin-bottom: 100px;
+}
+
+body {
+  font-family: 'Roboto';
+}
+
+.navbar-nav {
+  margin-bottom: 0;
+
+  a {
+    @include nav-bar;
+  }
+
+  .active {
+    border-top: $activeBorder;
+    border-bottom: $activeBorder;
+  }
+}
+
+.landing-page {
+
+  .main-title {
+    font-size: $titleFont;
+    line-height: 40px;
+
+    .gray-title {
+      @include gray-title;
+    }
+
+    .black-title {
+      @include black-title;
+    }
+  }
+
+  .title-img {
+    position: relative;
+
+    .img-text {
+      background-color: #fff;
+      color: $textColor;
+      font-size: $smallFont;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 221px;
+      height: 71px;
+      letter-spacing: 4px;
+      cursor: pointer;
+
+      p {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.about-container {
+  background-color: #FAFAFA;
+  height: 435px;
+
+  .about-img {
+
+    .about-img3 {
+      margin-top: 100px;
+    }
+  }
+
+  .about-text {
+    width: 500px;
+
+    .gray-title {
+      color: $titleColor;
+      font-weight: 300;
+      font-size: $titleFont;
+      margin-top: 100px;
+    }
+
+    .img-text {
+      background-color: #fff;
+      color: $textColor;
+      font-size: $smallFont;
+      width: 150px;
+      height: 71px;
+      letter-spacing: 4px;
+      cursor: pointer;
+    }
+  }
+}
+
+.mission-container {
+  .gray-title {
+    color: $titleColor;
+    font-weight: 300;
+    font-size: $titleFont;
+    margin-top: 200px;
+    margin-bottom: 0;
+  }
+
+  .points {
+    color: #F2F2F2;
+    font-size: 200px;
+    font-weight: 900;
+  }
+
+  .point-text {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 36px;
+  }
+
+  .p1-width {
+    width: 280px;
+  }
+
+  .p2-width {
+    width: 420px;
+  }
+}
+
+.sample-project {
+
+  .gray-title {
+    color: $titleColor;
+    font-weight: 300;
+    font-size: $titleFont;
+  }
+}
+
+.sample-project .sample-title {
+  width: 550px;
+  height: 244px;
+  // background-image: url(assets/images/bg_sample_project.png);
+  background-size: cover;
+  font-size: $titleFont;
+  font-weight: 700px;
+  line-height: 64px;
+  color: #F2F2F2;
+}
+
+.contact-form {
+  .gray-title {
+    color: $titleColor;
+    font-weight: 300;
+    font-size: $titleFont;
+  }
+}
+
+// Footer Section
+
+footer {
+  margin: 60px;
+} 
+  .logo-light {
+    margin-top: 50px;
+    line-height: 40px;
+  }
+
+  .logo {
+    margin-left: 50px;
+    width: 145px;
+    height: 94px;
+  }
+
+  .info {
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      color: blue;
+      cursor: pointer;
+      transform: scaleY(-1.5);
+
+    }
+  }
+
+
+// --- Page-2 Photo Gallery Styling ---
+.black-title {
+  font-size: $titleFont;
+  border-bottom: 1px solid #f8f6f6;
+}
+
+// --- Page-3 Our Project Page Styling ---
+.project-text {
+  width: 400px;
+}
+
+// --- Page-4 Contacts Page Styling ---
+.contact-info .info-text {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+
+// shared classes 
+.gray-title {
+  color: $titleColor;
+  font-weight: 300;
+  font-size: $titleFont;
+  margin-top: 100px;
+}
+
+.black-title {
+  font-weight: 700;
+  color: $textColor;
+  margin-bottom: 100px;
+}
+
+.next,
+.pre,
+.img-style {
+  transition: transform 0.5s ease;
+
+  &:hover {
+    background-color: #F9F9F9;
+    transform: scale(1.1);
+    box-shadow: 0px 0px 3px 1px #d1cece;
+  }
+}
+
+.next,
+.pre {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* thumbnail */
+.thumb {
+  width: 200px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* overlay hidden by default */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 99;
+}
+
+/* when target is active, show overlay */
+.overlay:target {
+  display: flex;
+}
+
+/* image inside overlay: scale to fit */
+.overlay img {
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  border-radius: 6px;
+}
+
+/* close button */
+.close {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.photo-item {
+  width: 210px;
+  height: 260px;
+  // background-image: url(assets/images/building1_fullscreen.jpg);
+  background-size: cover;
+}
+
+// responsive for mobile size
+@media screen and (max-width: 480px) {
+
+  // Home Page Sample Project
+  .sample-project .sample-title {
+    width: 560px;
+    margin-bottom: 20px;
+  }
+
+  .sample-img {
+    width: 540px;
+    margin-left: 80px;
+    margin-top: 40px;
+  }
+
+  .img-2 {
+    margin-left: 35px;
+  }
+
+  .img-5 {
+    margin-bottom: 40px;
+  }
+  
+  .sample-btn {
+    margin-left: 80px;
+  }
+  .sample-project .btn,
+  .contact-form .btn {
+    width: 300px;
+    margin-bottom: 50px;
+  }
+
+  //  Gallery Page Mobile View
+  .photo-item {
+    width: 500px;
+  }
+
+  // Contact Page Mobile view 
+  .contact-text {
+    margin-left: 70px;
+  }
+  .contact-info {
+    flex-direction: column;
+  }
+  // Footer section Mobile view
+ footer {
+  width: 650px;
+ }
+
+ .footer-margin {
+  margin-left: 200px;
+ }
+
+
+}
+
+// Tablet View
+@media screen and (max-width: 768px) {
+
+    // Home Page Sample Project
+  .sample-project .sample-title {
+    width: 560px;
+    margin-bottom: 20px;
+  }
+
+  .sample-img {
+    width: 700px;
+    margin-left: 0px;
+    margin-top: 40px;
+  }
+
+
+  .img-5 {
+    margin-bottom: 40px;
+  }
+  
+  .sample-btn {
+    margin-left: 50px;
+  }
+  .sample-project .btn,
+  .contact-form .btn {
+    width: 300px;
+    margin-bottom: 50px;
+  }
+
+  .input-width {
+    width: 700px;
+  }
+
+  // Gallery Page Tablet View
+.photo-item {
+  width: 750px;
+}
+
+  // Contact Page Mobile view 
+  .contact-text {
+    margin-left: 70px;
+  }
+  .contact-info {
+    flex-direction: column;
+  }
+
+// Footer tablet view
+.footer-margin {
+  margin-bottom: 100px;
+}
+
+.logo-light {
+  margin-left: 110px;
+}
+.media-icons {
+  margin-left: 150px;
+}
+}

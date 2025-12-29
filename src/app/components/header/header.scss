@@ -1,0 +1,41 @@
+
+$activeBorder: 1px solid gray;
+$titleFont: 64px;
+$smallFont: 12px;
+$titleColor: #BDBDBD;
+$textColor: #333333;
+
+@mixin nav-bar {
+  font-size: $smallFont;
+  padding: 0;
+  letter-spacing: 4px;
+
+}
+
+@mixin gray-title {
+  color: $titleColor;
+  font-weight: 300;
+}
+
+@mixin black-title {
+  font-weight: 700;
+  color: $textColor;
+  margin-bottom: 100px;
+}
+
+body {
+  font-family: 'Roboto';
+}
+
+.navbar-nav {
+  margin-bottom: 0;
+
+  a {
+    @include nav-bar;
+  }
+
+  .active {
+    border-top: $activeBorder;
+    border-bottom: $activeBorder;
+  }
+}
